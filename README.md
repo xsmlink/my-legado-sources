@@ -2,12 +2,12 @@
 
 Legado（阅读）复合书源：小说 + 漫画，206 条。
 
-和 [my-venera-sources](https://github.com/3176289965f-ai/my-venera-sources) 区分开：那边是 Venera 专用的纯漫画源（.js）；这里是 Legado 用的 JSON 复合源，含小说和漫画。
+和 [my-venera-sources](https://github.com/xsmlink/my-venera-sources) 区分开：那边是 Venera 专用的纯漫画源（.js）；这里是 Legado 用的 JSON 复合源，含小说和漫画。
 
 ## 订阅链接（在 Legado 里粘贴导入）
 
-- jsDelivr（推荐）：https://cdn.jsdelivr.net/gh/3176289965f-ai/my-legado-sources@main/bookSource.json
-- GitHub 原始地址：https://raw.githubusercontent.com/3176289965f-ai/my-legado-sources/main/bookSource.json
+- jsDelivr（推荐）：https://cdn.jsdelivr.net/gh/xsmlink/my-legado-sources@main/bookSource.json
+- GitHub 原始地址：https://raw.githubusercontent.com/xsmlink/my-legado-sources/main/bookSource.json
 
 在 Legado 里：书源管理 → 右上角菜单 → 订阅书源（或导入书源）→ 粘贴上面任一链接。
 
